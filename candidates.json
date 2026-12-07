@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-06T11:50:04Z",
+  "generated": "2026-12-07T13:17:19Z",
   "ciCheckIsHintOnly": true,
   "sources": {
     "self": {
@@ -8,11 +8,11 @@
     },
     "iptvorg-tr": {
       "ok": true,
-      "candidates": 220
+      "candidates": 222
     },
     "iptvorg-api": {
       "ok": true,
-      "candidates": 247
+      "candidates": 249
     },
     "free-tv": {
       "ok": true,
@@ -39,8 +39,8 @@
           "matchedName": "ATV (1080p)",
           "matchedTvgId": "ATV.tr@SD",
           "ciCheck": {
-            "ok": true,
-            "reason": null
+            "ok": false,
+            "reason": "TimeoutError"
           }
         },
         {
@@ -134,8 +134,8 @@
           "matchedName": "Show TV (1080p) [Geo-blocked]",
           "matchedTvgId": "ShowTV.tr@SD",
           "ciCheck": {
-            "ok": true,
-            "reason": null
+            "ok": false,
+            "reason": "TimeoutError"
           }
         }
       ]
@@ -688,7 +688,26 @@
       "id": "DMAX.tr",
       "rank": 26,
       "name": "DMAX",
-      "candidates": []
+      "candidates": [
+        {
+          "url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8",
+          "source": "iptvorg-tr",
+          "tier": "EXACT_ID",
+          "tierCode": 1,
+          "score": 1.0,
+          "trust": 0.675,
+          "priority": 0.675,
+          "heightHint": 1080,
+          "headers": {},
+          "labels": [],
+          "matchedName": "DMAX (1080p)",
+          "matchedTvgId": "DMAX.tr@SD",
+          "ciCheck": {
+            "ok": true,
+            "reason": null
+          }
+        }
+      ]
     },
     {
       "id": "TV100.tr",
