@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-09T16:36:42Z",
+  "generated": "2026-12-10T18:04:27Z",
   "ciCheckIsHintOnly": true,
   "sources": {
     "self": {
@@ -8,11 +8,11 @@
     },
     "iptvorg-tr": {
       "ok": true,
-      "candidates": 224
+      "candidates": 226
     },
     "iptvorg-api": {
       "ok": true,
-      "candidates": 251
+      "candidates": 253
     },
     "free-tv": {
       "ok": true,
@@ -204,8 +204,8 @@
           "matchedName": "TRT 1 (1440p)",
           "matchedTvgId": "TRT1.tr@HD",
           "ciCheck": {
-            "ok": true,
-            "reason": null
+            "ok": false,
+            "reason": "HTTP 403"
           }
         }
       ]
@@ -353,6 +353,24 @@
       "rank": 11,
       "name": "Beyaz TV",
       "candidates": [
+        {
+          "url": "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8",
+          "source": "iptvorg-tr",
+          "tier": "EXACT_ID",
+          "tierCode": 1,
+          "score": 1.0,
+          "trust": 0.9,
+          "priority": 0.9,
+          "heightHint": 1080,
+          "headers": {},
+          "labels": [],
+          "matchedName": "Beyaz TV (1080p)",
+          "matchedTvgId": "BeyazTV.tr@SD",
+          "ciCheck": {
+            "ok": true,
+            "reason": null
+          }
+        },
         {
           "url": "https://mn-nl.mncdn.com/blutv_beyaztv2/live.m3u8",
           "source": "iptvorg-tr",
@@ -969,8 +987,8 @@
           "matchedName": "Tele 1 (1080p)",
           "matchedTvgId": "Tele1.tr@SD",
           "ciCheck": {
-            "ok": false,
-            "reason": "HTTP 404"
+            "ok": true,
+            "reason": null
           }
         }
       ]
