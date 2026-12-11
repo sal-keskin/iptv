@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-10T18:04:27Z",
+  "generated": "2026-12-11T19:28:49Z",
   "ciCheckIsHintOnly": true,
   "sources": {
     "self": {
@@ -8,11 +8,11 @@
     },
     "iptvorg-tr": {
       "ok": true,
-      "candidates": 226
+      "candidates": 227
     },
     "iptvorg-api": {
       "ok": true,
-      "candidates": 253
+      "candidates": 254
     },
     "free-tv": {
       "ok": true,
@@ -57,8 +57,8 @@
           "matchedName": "ATV (360p)",
           "matchedTvgId": "ATV.tr@SD",
           "ciCheck": {
-            "ok": false,
-            "reason": "TimeoutError"
+            "ok": true,
+            "reason": null
           }
         }
       ]
@@ -134,8 +134,8 @@
           "matchedName": "Show TV (1080p) [Geo-blocked]",
           "matchedTvgId": "ShowTV.tr@SD",
           "ciCheck": {
-            "ok": false,
-            "reason": "TimeoutError"
+            "ok": true,
+            "reason": null
           }
         }
       ]
@@ -204,8 +204,8 @@
           "matchedName": "TRT 1 (1440p)",
           "matchedTvgId": "TRT1.tr@HD",
           "ciCheck": {
-            "ok": false,
-            "reason": "HTTP 403"
+            "ok": true,
+            "reason": null
           }
         }
       ]
@@ -987,8 +987,8 @@
           "matchedName": "Tele 1 (1080p)",
           "matchedTvgId": "Tele1.tr@SD",
           "ciCheck": {
-            "ok": true,
-            "reason": null
+            "ok": false,
+            "reason": "HTTP 404"
           }
         }
       ]
