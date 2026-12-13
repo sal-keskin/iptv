@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-12T18:06:06Z",
+  "generated": "2026-12-13T17:34:11Z",
   "ciCheckIsHintOnly": true,
   "sources": {
     "self": {
@@ -8,11 +8,11 @@
     },
     "iptvorg-tr": {
       "ok": true,
-      "candidates": 227
+      "candidates": 231
     },
     "iptvorg-api": {
       "ok": true,
-      "candidates": 254
+      "candidates": 258
     },
     "free-tv": {
       "ok": true,
@@ -39,8 +39,8 @@
           "matchedName": "ATV (1080p)",
           "matchedTvgId": "ATV.tr@SD",
           "ciCheck": {
-            "ok": false,
-            "reason": "TimeoutError"
+            "ok": true,
+            "reason": null
           }
         },
         {
@@ -57,8 +57,8 @@
           "matchedName": "ATV (360p)",
           "matchedTvgId": "ATV.tr@SD",
           "ciCheck": {
-            "ok": true,
-            "reason": null
+            "ok": false,
+            "reason": "TimeoutError"
           }
         }
       ]
@@ -134,8 +134,8 @@
           "matchedName": "Show TV (1080p) [Geo-blocked]",
           "matchedTvgId": "ShowTV.tr@SD",
           "ciCheck": {
-            "ok": true,
-            "reason": null
+            "ok": false,
+            "reason": "TimeoutError"
           }
         }
       ]
@@ -249,6 +249,24 @@
           "ciCheck": {
             "ok": false,
             "reason": "TimeoutError"
+          }
+        },
+        {
+          "url": "https://now-tv-m3u8.onrender.com/stream/nowtv.m3u8",
+          "source": "iptvorg-tr",
+          "tier": "ALIAS",
+          "tierCode": 2,
+          "score": 1.0,
+          "trust": 0.675,
+          "priority": 0.6075,
+          "heightHint": 720,
+          "headers": {},
+          "labels": [],
+          "matchedName": "NOW (720p)",
+          "matchedTvgId": "NOW.tr@SD",
+          "ciCheck": {
+            "ok": true,
+            "reason": null
           }
         }
       ]
@@ -586,8 +604,8 @@
           "matchedName": "TRT Cocuk (1440p)",
           "matchedTvgId": "TRTCocuk.tr@SD",
           "ciCheck": {
-            "ok": true,
-            "reason": null
+            "ok": false,
+            "reason": "HTTP 403"
           }
         }
       ]
@@ -623,23 +641,21 @@
       "name": "360",
       "candidates": [
         {
-          "url": "https://turkmedya-live.ercdn.net/tv360/tv360.m3u8",
+          "url": "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8",
           "source": "iptvorg-tr",
           "tier": "EXACT_ID",
           "tierCode": 1,
           "score": 1.0,
           "trust": 0.9,
           "priority": 0.9,
-          "heightHint": 720,
+          "heightHint": 1080,
           "headers": {},
-          "labels": [
-            "not 24/7"
-          ],
-          "matchedName": "360 TV (720p) [Not 24/7]",
+          "labels": [],
+          "matchedName": "360 (1080p)",
           "matchedTvgId": "360.tr@SD",
           "ciCheck": {
-            "ok": false,
-            "reason": "HTTP 404"
+            "ok": true,
+            "reason": null
           }
         }
       ]
