@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-16T14:19:02Z",
+  "generated": "2026-12-17T09:45:16Z",
   "ciCheckIsHintOnly": true,
   "sources": {
     "self": {
@@ -12,7 +12,7 @@
     },
     "iptvorg-api": {
       "ok": true,
-      "candidates": 256
+      "candidates": 181
     },
     "free-tv": {
       "ok": true,
@@ -40,7 +40,7 @@
           "matchedTvgId": "ATV.tr@SD",
           "ciCheck": {
             "ok": false,
-            "reason": "TimeoutError"
+            "reason": "URLError"
           }
         },
         {
@@ -57,8 +57,8 @@
           "matchedName": "ATV (360p)",
           "matchedTvgId": "ATV.tr@SD",
           "ciCheck": {
-            "ok": true,
-            "reason": null
+            "ok": false,
+            "reason": "URLError"
           }
         }
       ]
@@ -134,8 +134,8 @@
           "matchedName": "Show TV (1080p) [Geo-blocked]",
           "matchedTvgId": "ShowTV.tr@SD",
           "ciCheck": {
-            "ok": true,
-            "reason": null
+            "ok": false,
+            "reason": "URLError"
           }
         }
       ]
@@ -161,26 +161,6 @@
           "ciCheck": {
             "ok": true,
             "reason": null
-          }
-        },
-        {
-          "url": "https://tv8-live.daioncdn.net/tv8/tv8.m3u8",
-          "source": "iptvorg-api",
-          "tier": "EXACT_ID",
-          "tierCode": 1,
-          "score": 1.0,
-          "trust": 0.85,
-          "priority": 0.85,
-          "heightHint": 1080,
-          "headers": {},
-          "labels": [
-            "not 24/7"
-          ],
-          "matchedName": "TV 8",
-          "matchedTvgId": "TV8.tr@SD",
-          "ciCheck": {
-            "ok": false,
-            "reason": "HTTP 403"
           }
         }
       ]
@@ -229,8 +209,8 @@
           "matchedName": "NOW TV (720p)",
           "matchedTvgId": "NOW.tr@SD",
           "ciCheck": {
-            "ok": true,
-            "reason": null
+            "ok": false,
+            "reason": "URLError"
           }
         },
         {
@@ -247,8 +227,8 @@
           "matchedName": "NOW (720p)",
           "matchedTvgId": "NOW.tr@SD",
           "ciCheck": {
-            "ok": true,
-            "reason": null
+            "ok": false,
+            "reason": "URLError"
           }
         },
         {
@@ -294,24 +274,6 @@
           "ciCheck": {
             "ok": true,
             "reason": null
-          }
-        },
-        {
-          "url": "https://kanal7.blutv.com/blutv_kanal7_live/live.m3u8",
-          "source": "iptvorg-api",
-          "tier": "EXACT_ID",
-          "tierCode": 1,
-          "score": 1.0,
-          "trust": 0.85,
-          "priority": 0.85,
-          "heightHint": 720,
-          "headers": {},
-          "labels": [],
-          "matchedName": "Kanal 7",
-          "matchedTvgId": "Kanal7.tr@SD",
-          "ciCheck": {
-            "ok": false,
-            "reason": "URLError"
           }
         }
       ]
@@ -387,26 +349,6 @@
           "ciCheck": {
             "ok": true,
             "reason": null
-          }
-        },
-        {
-          "url": "https://mn-nl.mncdn.com/blutv_beyaztv2/live.m3u8",
-          "source": "iptvorg-api",
-          "tier": "EXACT_ID",
-          "tierCode": 1,
-          "score": 1.0,
-          "trust": 0.85,
-          "priority": 0.85,
-          "heightHint": 720,
-          "headers": {},
-          "labels": [
-            "not 24/7"
-          ],
-          "matchedName": "Beyaz TV",
-          "matchedTvgId": "BeyazTV.tr@SD",
-          "ciCheck": {
-            "ok": false,
-            "reason": "RemoteDisconnected"
           }
         }
       ]
@@ -488,8 +430,8 @@
           "matchedName": "A2TV (1080p)",
           "matchedTvgId": "A2TV.tr@SD",
           "ciCheck": {
-            "ok": true,
-            "reason": null
+            "ok": false,
+            "reason": "URLError"
           }
         }
       ]
@@ -538,8 +480,8 @@
           "matchedName": "A Haber (1080p)",
           "matchedTvgId": "AHaber.tr@SD",
           "ciCheck": {
-            "ok": true,
-            "reason": null
+            "ok": false,
+            "reason": "URLError"
           }
         }
       ]
@@ -631,8 +573,8 @@
           "matchedName": "A Spor (1080p)",
           "matchedTvgId": "ASpor.tr@SD",
           "ciCheck": {
-            "ok": true,
-            "reason": null
+            "ok": false,
+            "reason": "URLError"
           }
         }
       ]
@@ -773,26 +715,6 @@
             "ok": true,
             "reason": null
           }
-        },
-        {
-          "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe4598be8e5d.smil/playlist.m3u8",
-          "source": "iptvorg-api",
-          "tier": "EXACT_ID",
-          "tierCode": 1,
-          "score": 1.0,
-          "trust": 0.6375,
-          "priority": 0.6375,
-          "heightHint": 360,
-          "headers": {},
-          "labels": [
-            "not 24/7"
-          ],
-          "matchedName": "TGRT Haber",
-          "matchedTvgId": "TGRTHaber.tr@SD",
-          "ciCheck": {
-            "ok": true,
-            "reason": null
-          }
         }
       ]
     },
@@ -815,8 +737,8 @@
           "matchedName": "Minika Cocuk (720p)",
           "matchedTvgId": "MinikaCocuk.tr@SD",
           "ciCheck": {
-            "ok": true,
-            "reason": null
+            "ok": false,
+            "reason": "URLError"
           }
         },
         {
@@ -833,8 +755,8 @@
           "matchedName": "Minika Cocuk (576p)",
           "matchedTvgId": "MinikaCocuk.tr@SD",
           "ciCheck": {
-            "ok": true,
-            "reason": null
+            "ok": false,
+            "reason": "URLError"
           }
         }
       ]
@@ -843,26 +765,7 @@
       "id": "UlkeTV.tr",
       "rank": 30,
       "name": "Ülke TV",
-      "candidates": [
-        {
-          "url": "http://217.174.229.138:8000/play/a0el",
-          "source": "iptvorg-api",
-          "tier": "EXACT_ID",
-          "tierCode": 1,
-          "score": 1.0,
-          "trust": 0.6375,
-          "priority": 0.6375,
-          "heightHint": null,
-          "headers": {},
-          "labels": [],
-          "matchedName": "Ulke TV",
-          "matchedTvgId": "UlkeTV.tr@SD",
-          "ciCheck": {
-            "ok": false,
-            "reason": "URLError"
-          }
-        }
-      ]
+      "candidates": []
     },
     {
       "id": "HaberGlobal.tr",
@@ -1005,8 +908,8 @@
           "matchedName": "Tele 1 (1080p)",
           "matchedTvgId": "Tele1.tr@SD",
           "ciCheck": {
-            "ok": false,
-            "reason": "HTTP 404"
+            "ok": true,
+            "reason": null
           }
         }
       ]
