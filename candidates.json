@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-17T09:45:16Z",
+  "generated": "2026-12-18T09:31:28Z",
   "ciCheckIsHintOnly": true,
   "sources": {
     "self": {
@@ -8,11 +8,11 @@
     },
     "iptvorg-tr": {
       "ok": true,
-      "candidates": 178
+      "candidates": 181
     },
     "iptvorg-api": {
       "ok": true,
-      "candidates": 181
+      "candidates": 184
     },
     "free-tv": {
       "ok": true,
@@ -40,7 +40,7 @@
           "matchedTvgId": "ATV.tr@SD",
           "ciCheck": {
             "ok": false,
-            "reason": "URLError"
+            "reason": "TimeoutError"
           }
         },
         {
@@ -58,7 +58,7 @@
           "matchedTvgId": "ATV.tr@SD",
           "ciCheck": {
             "ok": false,
-            "reason": "URLError"
+            "reason": "TimeoutError"
           }
         }
       ]
@@ -134,8 +134,8 @@
           "matchedName": "Show TV (1080p) [Geo-blocked]",
           "matchedTvgId": "ShowTV.tr@SD",
           "ciCheck": {
-            "ok": false,
-            "reason": "URLError"
+            "ok": true,
+            "reason": null
           }
         }
       ]
@@ -209,8 +209,8 @@
           "matchedName": "NOW TV (720p)",
           "matchedTvgId": "NOW.tr@SD",
           "ciCheck": {
-            "ok": false,
-            "reason": "URLError"
+            "ok": true,
+            "reason": null
           }
         },
         {
@@ -228,7 +228,7 @@
           "matchedTvgId": "NOW.tr@SD",
           "ciCheck": {
             "ok": false,
-            "reason": "URLError"
+            "reason": "TimeoutError"
           }
         },
         {
@@ -347,8 +347,8 @@
           "matchedName": "Beyaz TV (1080p)",
           "matchedTvgId": "BeyazTV.tr@SD",
           "ciCheck": {
-            "ok": true,
-            "reason": null
+            "ok": false,
+            "reason": "URLError"
           }
         }
       ]
@@ -430,8 +430,8 @@
           "matchedName": "A2TV (1080p)",
           "matchedTvgId": "A2TV.tr@SD",
           "ciCheck": {
-            "ok": false,
-            "reason": "URLError"
+            "ok": true,
+            "reason": null
           }
         }
       ]
@@ -480,8 +480,8 @@
           "matchedName": "A Haber (1080p)",
           "matchedTvgId": "AHaber.tr@SD",
           "ciCheck": {
-            "ok": false,
-            "reason": "URLError"
+            "ok": true,
+            "reason": null
           }
         }
       ]
@@ -573,8 +573,8 @@
           "matchedName": "A Spor (1080p)",
           "matchedTvgId": "ASpor.tr@SD",
           "ciCheck": {
-            "ok": false,
-            "reason": "URLError"
+            "ok": true,
+            "reason": null
           }
         }
       ]
@@ -737,8 +737,8 @@
           "matchedName": "Minika Cocuk (720p)",
           "matchedTvgId": "MinikaCocuk.tr@SD",
           "ciCheck": {
-            "ok": false,
-            "reason": "URLError"
+            "ok": true,
+            "reason": null
           }
         },
         {
@@ -755,8 +755,8 @@
           "matchedName": "Minika Cocuk (576p)",
           "matchedTvgId": "MinikaCocuk.tr@SD",
           "ciCheck": {
-            "ok": false,
-            "reason": "URLError"
+            "ok": true,
+            "reason": null
           }
         }
       ]
@@ -908,8 +908,8 @@
           "matchedName": "Tele 1 (1080p)",
           "matchedTvgId": "Tele1.tr@SD",
           "ciCheck": {
-            "ok": true,
-            "reason": null
+            "ok": false,
+            "reason": "URLError"
           }
         }
       ]
