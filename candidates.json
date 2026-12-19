@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-18T09:31:28Z",
+  "generated": "2026-12-19T09:08:48Z",
   "ciCheckIsHintOnly": true,
   "sources": {
     "self": {
@@ -39,8 +39,8 @@
           "matchedName": "ATV (1080p)",
           "matchedTvgId": "ATV.tr@SD",
           "ciCheck": {
-            "ok": false,
-            "reason": "TimeoutError"
+            "ok": true,
+            "reason": null
           }
         },
         {
@@ -57,8 +57,8 @@
           "matchedName": "ATV (360p)",
           "matchedTvgId": "ATV.tr@SD",
           "ciCheck": {
-            "ok": false,
-            "reason": "TimeoutError"
+            "ok": true,
+            "reason": null
           }
         }
       ]
@@ -227,8 +227,8 @@
           "matchedName": "NOW (720p)",
           "matchedTvgId": "NOW.tr@SD",
           "ciCheck": {
-            "ok": false,
-            "reason": "TimeoutError"
+            "ok": true,
+            "reason": null
           }
         },
         {
@@ -347,8 +347,8 @@
           "matchedName": "Beyaz TV (1080p)",
           "matchedTvgId": "BeyazTV.tr@SD",
           "ciCheck": {
-            "ok": false,
-            "reason": "URLError"
+            "ok": true,
+            "reason": null
           }
         }
       ]
@@ -548,8 +548,8 @@
           "matchedName": "TRT Cocuk (1440p)",
           "matchedTvgId": "TRTCocuk.tr@SD",
           "ciCheck": {
-            "ok": false,
-            "reason": "HTTP 403"
+            "ok": true,
+            "reason": null
           }
         }
       ]
@@ -909,7 +909,7 @@
           "matchedTvgId": "Tele1.tr@SD",
           "ciCheck": {
             "ok": false,
-            "reason": "URLError"
+            "reason": "HTTP 404"
           }
         }
       ]
